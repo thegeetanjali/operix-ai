@@ -1,0 +1,9 @@
+Always follow this file 
+Follow tailwindcss strictly for styling
+Use react icons only no emojies
+Folow the tech stack for the frontend react + tailwindcss
+for backend express.js and node.js
+generate optimized and clean code
+code strictly according to the screenshort and update css files accordingly 
+and always update the ./README.md files
+Investigate the bug and explain your proposed fix. Dont write any code until i approve the plan
