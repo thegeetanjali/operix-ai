@@ -1,6 +1,8 @@
 import { useState } from "react"
 import { Eye, EyeOff } from "lucide-react"
 import { Link, useNavigate } from "react-router-dom"
+import logo from "../../assets/logo.jpg";
+import loginimg from "../../assets/loginimg.png";
 
 export default function Login() {
   const [showPassword, setShowPassword] = useState(false)
@@ -16,18 +18,13 @@ export default function Login() {
       <form onSubmit={handleLogin} className="bg-white w-full max-w-md rounded-2xl shadow-xl px-8 py-10 relative">
         
         {/* Decorative Shapes */}
-        <div className="absolute -top-6 left-1/2 -translate-x-1/2 flex gap-2">
-          <div className="w-6 h-6 bg-yellow-400 rounded-sm rotate-12" />
-          <div className="w-6 h-6 bg-green-400 rounded-sm" />
-          <div className="w-6 h-6 bg-gray-300 rounded-full" />
-          <div className="w-6 h-6 bg-teal-600 rounded-lg" />
-          <div className="w-6 h-6 bg-pink-400 rounded-sm" />
-        </div>
+        <img src={loginimg} alt="Login Illustration" className="w-28 absolute -top-8 left-1/2 -translate-x-1/2 select-none pointer-events-none" draggable="false" />
 
         {/* Logo */}
-        <div className="flex justify-center mb-4">
-          <div className="text-blue-600 text-3xl font-bold">▲</div>
-        </div>
+        <img
+          src={logo} alt="Logo"
+          className="w-12 h-12 object-contain mx-auto mb-4"
+        />
 
         <h2 className="text-center text-xl font-semibold mb-6">Log in</h2>
 
@@ -94,9 +91,9 @@ export default function Login() {
             <input type="checkbox" className="accent-blue-600" />
             Remember me
           </label>
-          <a href="#" className="text-blue-600 hover:underline">
+          <Link to="/password-recovery" className="text-blue-600 hover:underline">
             Reset Password?
-          </a>
+          </Link>
         </div>
 
         {/* Login Button */}

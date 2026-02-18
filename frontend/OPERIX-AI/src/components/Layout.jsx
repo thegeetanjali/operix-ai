@@ -11,12 +11,8 @@ export default function Layout() {
       </div>
       {/* Main Area */}
       <div className="flex-1 ml-56 flex flex-col min-w-0">
-        {/* Fixed Navbar */}
-        <div className="fixed top-0 left-56 right-0 h-[72px] z-20 bg-white border-b">
-          <Navbar />
-        </div>
-        {/* Scrollable Content */}
-        <main className="mt-[72px] flex-1 overflow-y-auto px-4 md:px-8 lg:px-16 pb-8 min-w-0">
+        {/* Scrollable Content (no Navbar) */}
+        <main className="flex-1 overflow-y-auto px-4 md:px-8 lg:px-16 pb-8 min-w-0">
           <Outlet />
         </main>
       </div>

@@ -1,5 +1,6 @@
 import StatCard from '../components/StatCard';
 import { FiTrendingUp, FiShoppingBag, FiBarChart2, FiCheckCircle, FiClock, FiXCircle } from 'react-icons/fi';
+import { FaFileCsv } from "react-icons/fa";
 import { MdCategory } from 'react-icons/md';
 
 
@@ -73,7 +74,7 @@ const Sales = () => {
             <div className="flex items-center justify-between mb-4">
               <h2 className="text-lg font-semibold">Sales Report</h2>
               <button className="flex items-center gap-2 bg-green-100 text-green-700 px-3 py-1.5 rounded-lg text-sm font-medium">
-                <FaRegFileCsv /> Export CSV
+                <FaFileCsv /> Export CSV
               </button>
             </div>
 

@@ -1,6 +1,8 @@
 import { useState } from "react"
 import { Eye, EyeOff } from "lucide-react"
 import { Link, useNavigate } from "react-router-dom"
+import logo from "../../assets/logo.jpg"
+import signupimg from "../../assets/signupimg.png"
 
 export default function Signup() {
   const [showPassword, setShowPassword] = useState(false)
@@ -17,18 +19,13 @@ export default function Signup() {
       <div className="bg-white w-full max-w-md rounded-2xl shadow-xl px-4 sm:px-8 py-8 sm:py-10 relative">
 
         {/* Top Illustration */}
-        <div className="absolute -top-14 right-6">
-          <div className="relative">
-            <div className="w-10 h-10 bg-green-500 rounded-full absolute -left-6 top-4" />
-            <div className="w-10 h-14 bg-yellow-400 rounded-full" />
-            <div className="w-0 h-0 border-l-[30px] border-l-transparent border-b-[40px] border-b-teal-700 ml-6 -mt-6" />
-          </div>
-        </div>
+        <img src={signupimg} alt="Signup Illustration" className="w-28 absolute -top-8 left-1/2 -translate-x-1/2 select-none pointer-events-none" draggable="false" />
 
         {/* Logo */}
-        <div className="flex justify-center mb-4">
-          <div className="text-blue-600 text-3xl font-bold">▲</div>
-        </div>
+        <img
+          src={logo} alt="Logo"
+          className="w-12 h-12 object-contain mx-auto mb-4"
+        />
 
         <h2 className="text-center text-xl font-semibold mb-6">Sign Up</h2>
 
